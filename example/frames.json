@@ -1,0 +1,29 @@
+{
+  "mode": "video",
+  "source": "demo\\virtual_board_replay.mp4",
+  "requested_frames": 3,
+  "captured_frames": 3,
+  "frames": [
+    {
+      "file": "frame_01.png",
+      "width": 1280,
+      "height": 720,
+      "video_frame_index": 0,
+      "source_time_s": 0.0
+    },
+    {
+      "file": "frame_02.png",
+      "width": 1280,
+      "height": 720,
+      "video_frame_index": 75,
+      "source_time_s": 5.0
+    },
+    {
+      "file": "frame_03.png",
+      "width": 1280,
+      "height": 720,
+      "video_frame_index": 150,
+      "source_time_s": 10.0
+    }
+  ]
+}
