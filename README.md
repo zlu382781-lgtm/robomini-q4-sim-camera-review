@@ -1,10 +1,12 @@
 # ROBOMINI 第 4 项准备 · 仿真相机取图验证
 
-[Gazebo 场地取图](arena_check/frame_01.png) · [ROS 采样报告](arena_check/frames.json) · [离线回放输入](demo/virtual_board_replay.mp4)
+[观看取图验证视频](demo/camera_integration_review.mp4) · [Gazebo 场地取图](arena_check/frame_01.png) · [ROS 采样报告](arena_check/frames.json) · [离线采样报告](example/frames.json)
 
 ![独立固定相机实时采集到的 RoboMini 场地](arena_check/frame_01.png)
 
 本仓库用来检查图像能否从视频文件或 ROS 2 图像话题传到本地 PNG。采样结果记录输入来源、帧序号或消息时间和图像大小。
+
+演示视频分为两段。前段展示 Gazebo 实测存下的三张原图和各自的 ROS 消息时间戳。后段播放虚拟棋盘回放输入，并列出离线取帧位置。视频作为第四题的相机取图补充材料，四阶段考核仍需对应的演示材料和结果。取图实现见 [Python 采样代码](frame_check.py) 和 [Gazebo 环境脚本](run_arena_camera_check.sh)。
 
 | 验证项目 | 状态 |
 | --- | --- |
@@ -44,7 +46,7 @@ bash run_arena_camera_check.sh ~/robomini_sim arena_run
 
 ## 复现离线示例
 
-在仓库目录内使用装有 OpenCV 的 Python。为避免覆盖上次采集结果，每次使用新输出目录。
+在仓库目录内使用装有 OpenCV 的 Python，输入使用[虚拟棋盘视频](demo/virtual_board_replay.mp4)。为避免覆盖上次采集结果，每次使用新输出目录。
 
 ```text
 python -m pip install -r requirements.txt
