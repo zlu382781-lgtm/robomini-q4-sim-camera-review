@@ -1,0 +1,32 @@
+{
+  "mode": "ros",
+  "source": "/camera/image_raw",
+  "requested_frames": 3,
+  "captured_frames": 3,
+  "frames": [
+    {
+      "file": "frame_01.png",
+      "width": 640,
+      "height": 480,
+      "ros_stamp_s": 0,
+      "ros_stamp_ns": 600000000,
+      "elapsed_s": 4.635406
+    },
+    {
+      "file": "frame_02.png",
+      "width": 640,
+      "height": 480,
+      "ros_stamp_s": 1,
+      "ros_stamp_ns": 100000000,
+      "elapsed_s": 5.347067
+    },
+    {
+      "file": "frame_03.png",
+      "width": 640,
+      "height": 480,
+      "ros_stamp_s": 2,
+      "ros_stamp_ns": 400000000,
+      "elapsed_s": 6.847703
+    }
+  ]
+}
