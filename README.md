@@ -1,12 +1,12 @@
 # ROBOMINI 第 4 项准备 · 仿真相机取图验证
 
-[观看取图验证视频](demo/camera_integration_review.mp4) · [Gazebo 场地取图](arena_check/frame_01.png) · [ROS 采样报告](arena_check/frames.json) · [离线采样报告](example/frames.json)
+[观看取图验证视频](demo/camera_integration_review.mp4) · [虚拟机复测图像](arena_recheck/frame_01.png) · [本次 ROS 采样报告](arena_recheck/frames.json) · [离线采样报告](example/frames.json)
 
-![独立固定相机实时采集到的 RoboMini 场地](arena_check/frame_01.png)
+![独立固定相机实时采集到的 RoboMini 场地](arena_recheck/frame_01.png)
 
 本仓库用来检查图像能否从视频文件或 ROS 2 图像话题传到本地 PNG。采样结果记录输入来源、帧序号或消息时间和图像大小。
 
-演示视频分为两段。前段展示 Gazebo 实测存下的三张原图和各自的 ROS 消息时间戳。后段播放虚拟棋盘回放输入，并列出离线取帧位置。视频作为第四题的相机取图补充材料，四阶段考核仍需对应的演示材料和结果。取图实现见 [Python 采样代码](frame_check.py) 和 [Gazebo 环境脚本](run_arena_camera_check.sh)。
+演示视频分为两段。前段展示从 Windows 内的 VirtualBox Ubuntu 实测保存的三张原图和各自的 ROS 消息时间戳。后段播放虚拟棋盘回放输入，并列出离线取帧位置。视频作为第四题的相机取图补充材料，四阶段考核仍需对应的演示材料和结果。取图实现见 [Python 采样代码](frame_check.py) 和 [Gazebo 环境脚本](run_arena_camera_check.sh)。
 
 | 验证项目 | 状态 |
 | --- | --- |
@@ -17,7 +17,7 @@
 
 实时测试使用官方仓库里的静态 `robomini_field` 场地模型和单独配置的固定相机。该场景仅用于实时图像验证。离线视频是此前渲染的虚拟棋盘对照。两类结果分开保存。
 
-实时报告记录了三个递增的 ROS 时间戳。三张 PNG 的内容相同，与固定相机拍摄静态场景相符。该结果验证了消息到达和存盘，动态画面表现尚待验证。
+12 月 9 日通过 Windows 连接 VirtualBox 中的 Ubuntu 24.04.5 复测，保存了 3/3 张 640×480 图像，ROS 消息时间戳依次为 0.100、1.000、1.200 秒。三张 PNG 的内容相同，与固定相机拍摄静态场景相符。该结果验证了消息到达和存盘，动态画面表现尚待验证。[先前的 ROS 采样报告](arena_check/frames.json)
 
 ## 四阶段历史仿真记录
 
