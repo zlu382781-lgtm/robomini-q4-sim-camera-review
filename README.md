@@ -6,14 +6,14 @@
 
 本仓库用来检查图像能否从视频文件或 ROS 2 图像话题传到本地 PNG。采样结果记录输入来源、帧序号或消息时间和图像大小。
 
-补充视频先展示从 Windows 内的 VirtualBox Ubuntu 实测保存的三张原图和 ROS 时间戳，再展示离线取帧，最后逐页说明四份历史裁判快照的来源和分数。四个阶段的实际运行录像仍待补。取图实现见 [Python 采样代码](frame_check.py) 和 [Gazebo 环境脚本](run_arena_camera_check.sh)。
+补充视频先展示从 Windows 内的 VirtualBox Ubuntu 实测保存的三张原图和 ROS 时间戳，再展示离线取帧，最后逐页说明四份历史裁判快照的来源和分数。12 月 13 日的两段新录屏另有可核对的四阶段计分和转段记录，见[四阶段录屏索引](stage_evidence.md#12-月-13-日分阶段录屏索引)。取图实现见 [Python 采样代码](frame_check.py) 和 [Gazebo 环境脚本](run_arena_camera_check.sh)。
 
 | 验证项目 | 状态 |
 | --- | --- |
 | Windows 离线回放 | 已从虚拟棋盘演示取出 3 帧，分别对应 0、5 和 10 秒 |
 | Ubuntu 上的 Gazebo → ROS 2 相机取图 | 已在 Ubuntu 24.04、Gazebo Harmonic 8.15.0 和 ROS 2 Jazzy 上取到 3/3 张 640×480 图像 |
 | 四阶段历史仿真 | 有四个阶段的分开试验快照，见[分阶段证据核对](stage_evidence.md) |
-| 第 4 项分阶段验收 | 11 月 19 日有历史分数快照。12 月 9 日复测记录得分为 0，仍缺正式分阶段演示 |
+| 第 4 项分阶段验收 | 12 月 13 日已有四阶段计分与转段录屏证据。对应完整日志和代码版本待核，考核得分由评审认定 |
 
 实时测试使用官方仓库里的静态 `robomini_field` 场地模型和单独配置的固定相机。该场景仅用于实时图像验证。离线视频是此前渲染的虚拟棋盘对照。两类结果分开保存。
 
@@ -36,7 +36,7 @@
 
 [分阶段证据核对](stage_evidence.md)列出了每份源记录、激活数量及录像核验状态，同时保留了小能量的较早一次试验。
 
-固定靶与随机固定靶已分别整理为[第一阶段结果图](stage_receipts/fixed_result_summary.png)和[第二阶段结果图](stage_receipts/random_fixed_result_summary.png)。两张图均来自历史裁判记录，原始运行画面仍待补。
+固定靶与随机固定靶已分别整理为[第一阶段结果图](stage_receipts/fixed_result_summary.png)和[第二阶段结果图](stage_receipts/random_fixed_result_summary.png)。两张图均来自 11 月 19 日的裁判记录，12 月 13 日的原片时间另见录屏索引。
 
 ## 正式展示材料怎么录和核对
 
